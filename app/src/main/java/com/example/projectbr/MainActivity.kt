@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity() {
             settings.allowContentAccess = true
             settings.useWideViewPort = true
             settings.loadWithOverviewMode = true
-            settings.mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS
+            settings.mixedContentMode = 0 // WebSettings.MIXED_CONTENT_ALWAYS: permite o Three.js do CDN na pagina local
             settings.mediaPlaybackRequiresUserGesture = false
             webViewClient = WebViewClient()
             webChromeClient = WebChromeClient()
